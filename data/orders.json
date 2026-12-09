@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "SQ-8MSQH73",
+    "createdAt": "2026-12-09T14:43:06.617Z",
+    "customer": {
+      "name": "TEST ORDER - delete me",
+      "phone": "01000000000",
+      "address": "test",
+      "city": "Alexandria",
+      "note": "automated check"
+    },
+    "items": [
+      {
+        "slug": "the-quiet-street",
+        "name": "The Quiet Street",
+        "price": 320,
+        "qty": 1
+      }
+    ],
+    "total": 320,
+    "reference": "TEST-REF-999",
+    "method": "manual-transfer",
+    "status": "pending"
+  }
+]
