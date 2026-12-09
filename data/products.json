@@ -1,0 +1,206 @@
+[
+  {
+    "id": "the-quiet-street",
+    "slug": "the-quiet-street",
+    "en": {
+      "name": "The Quiet Street",
+      "desc": "A family on one street, told across four summers."
+    },
+    "ar": {
+      "name": "الشارع الهادي",
+      "desc": "عيلة في شارع واحد، حكايتها على أربع صيفيات."
+    },
+    "price": 320,
+    "category": "novels",
+    "stock": 14,
+    "image": "/products/the-quiet-street.svg",
+    "featured": true
+  },
+  {
+    "id": "salt-and-sea",
+    "slug": "salt-and-sea",
+    "en": {
+      "name": "Salt and Sea",
+      "desc": "A fisherman keeps a notebook of everything the sea takes."
+    },
+    "ar": {
+      "name": "ملح وبحر",
+      "desc": "صياد بيكتب في كشكول كل حاجة البحر بياخدها."
+    },
+    "price": 280,
+    "category": "novels",
+    "stock": 20,
+    "image": "/products/salt-and-sea.svg",
+    "featured": false
+  },
+  {
+    "id": "the-last-tram",
+    "slug": "the-last-tram",
+    "en": {
+      "name": "The Last Tram",
+      "desc": "Three strangers share the final ride of a city line."
+    },
+    "ar": {
+      "name": "آخر ترام",
+      "desc": "تلاتة غرب يشاركوا آخر رحلة في خط ترام."
+    },
+    "price": 350,
+    "category": "novels",
+    "stock": 9,
+    "image": "/products/the-last-tram.svg",
+    "featured": true
+  },
+  {
+    "id": "letters-to-nadia",
+    "slug": "letters-to-nadia",
+    "en": {
+      "name": "Letters to Nadia",
+      "desc": "Letters never sent, found in a drawer forty years later."
+    },
+    "ar": {
+      "name": "رسايل لنادية",
+      "desc": "رسايل ما اتبعتتش، اتلاقت في درج بعد أربعين سنة."
+    },
+    "price": 300,
+    "category": "novels",
+    "stock": 12,
+    "image": "/products/letters-to-nadia.svg",
+    "featured": false
+  },
+  {
+    "id": "my-first-atlas",
+    "slug": "my-first-atlas",
+    "en": {
+      "name": "My First Atlas",
+      "desc": "Maps, animals and flags for young readers."
+    },
+    "ar": {
+      "name": "أول أطلس ليا",
+      "desc": "خرايط وحيوانات وأعلام للصغيرين."
+    },
+    "price": 240,
+    "category": "kids",
+    "stock": 25,
+    "image": "/products/my-first-atlas.svg",
+    "featured": false
+  },
+  {
+    "id": "the-brave-hen",
+    "slug": "the-brave-hen",
+    "en": {
+      "name": "The Brave Hen",
+      "desc": "A hen who will not move for anyone, with pictures on every page."
+    },
+    "ar": {
+      "name": "الفرخة الشجاعة",
+      "desc": "فرخة مش هتتنازل لحد، وفيها رسم في كل صفحة."
+    },
+    "price": 190,
+    "category": "kids",
+    "stock": 30,
+    "image": "/products/the-brave-hen.svg",
+    "featured": true
+  },
+  {
+    "id": "numbers-party",
+    "slug": "numbers-party",
+    "en": {
+      "name": "Numbers Party",
+      "desc": "Counting games that make numbers feel like toys."
+    },
+    "ar": {
+      "name": "حفلة الأرقام",
+      "desc": "ألعاب عد بتخلي الأرقام شبه اللعب."
+    },
+    "price": 210,
+    "category": "kids",
+    "stock": 22,
+    "image": "/products/numbers-party.svg",
+    "featured": false
+  },
+  {
+    "id": "grammar-drills",
+    "slug": "grammar-drills",
+    "en": {
+      "name": "Grammar Drills",
+      "desc": "Two hundred short exercises with the answers at the back."
+    },
+    "ar": {
+      "name": "تدريبات النحو",
+      "desc": "مئتين تمرين قصير والإجابات في الآخر."
+    },
+    "price": 260,
+    "category": "study",
+    "stock": 18,
+    "image": "/products/grammar-drills.svg",
+    "featured": false
+  },
+  {
+    "id": "physics-notes",
+    "slug": "physics-notes",
+    "en": {
+      "name": "Physics Notes",
+      "desc": "One-page summaries of every chapter in the secondary syllabus."
+    },
+    "ar": {
+      "name": "ملخص الفيزياء",
+      "desc": "ملخص صفحة لكل فصل في منهج الثانوي."
+    },
+    "price": 300,
+    "category": "study",
+    "stock": 16,
+    "image": "/products/physics-notes.svg",
+    "featured": false
+  },
+  {
+    "id": "english-phrases",
+    "slug": "english-phrases",
+    "en": {
+      "name": "Everyday English Phrases",
+      "desc": "Four hundred phrases grouped by situation."
+    },
+    "ar": {
+      "name": "عبارات إنجليزي كل يوم",
+      "desc": "أربعمية عبارة مرتبة حسب الموقف."
+    },
+    "price": 220,
+    "category": "study",
+    "stock": 28,
+    "image": "/products/english-phrases.svg",
+    "featured": false
+  },
+  {
+    "id": "on-reading",
+    "slug": "on-reading",
+    "en": {
+      "name": "On Reading",
+      "desc": "Short essays on why reading slowly still matters."
+    },
+    "ar": {
+      "name": "عن القراءة",
+      "desc": "مقالات قصيرة عن ليه القراءة البطيئة لسه مهمة."
+    },
+    "price": 340,
+    "category": "thought",
+    "stock": 11,
+    "image": "/products/on-reading.svg",
+    "featured": true
+  },
+  {
+    "id": "city-and-memory",
+    "slug": "city-and-memory",
+    "en": {
+      "name": "City and Memory",
+      "desc": "How a city remembers what its people forget."
+    },
+    "ar": {
+      "name": "المدينة والذاكرة",
+      "desc": "إزاي المدينة بتفتكر اللي الناس بتنساه."
+    },
+    "price": 380,
+    "category": "thought",
+    "stock": 8,
+    "image": "/products/city-and-memory.svg",
+    "featured": false
+  }
+]
